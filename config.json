@@ -1,0 +1,36 @@
+{
+    "database": {
+        "uri": "sqlite:///ams.db",
+        "echo": false
+    },
+    "hardware": {
+        "can_channel": "can0",
+        "can_bitrate": 125000,
+        "display_port": "/dev/ttyUSB0",
+        "buzzer_port": "/dev/ttyUSB1",
+        "door_lock_port": "/dev/ttyUSB2"
+    },
+    "api": {
+        "base_url": "https://amsenterprise.jiobp.com",
+        "timeout": 10,
+        "retry_attempts": 3
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "ams.log",
+        "max_size": 5242880,
+        "backup_count": 5
+    },
+    "security": {
+        "session_timeout": 300,
+        "max_login_attempts": 3,
+        "password_min_length": 8
+    },
+    "system": {
+        "timezone": "Asia/Kolkata",
+        "update_check_interval": 1800,
+        "status_report_interval": 120,
+        "activity_sync_interval": 70,
+        "event_sync_interval": 80
+    }
+}
